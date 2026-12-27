@@ -1,0 +1,398 @@
+{
+  "schema": 1,
+  "game": "FM27",
+  "release": "rosters-001",
+  "rules": {
+    "europe": "zero-or-one",
+    "ddt": "zero-or-one",
+    "international-v1": {
+      "single": [
+        "super",
+        "challenge",
+        "open",
+        "rising",
+        "trophy",
+        "youth",
+        "nations"
+      ],
+      "linked": [
+        "east",
+        "world",
+        "youth",
+        "nations"
+      ],
+      "exclusiveModes": true
+    },
+    "warnings": [
+      {
+        "with": [
+          "kr-jp-cups"
+        ],
+        "anyOf": [
+          "east",
+          "super",
+          "challenge"
+        ],
+        "message": "한일 대회와 동북아 대회 동시 사용 시 일정이 늘어날 수 있습니다."
+      },
+      {
+        "with": [
+          "kp"
+        ],
+        "anyOf": [
+          "eu-jp",
+          "eu-jp-kp",
+          "eu-kr",
+          "eu-kr-kp",
+          "eu-kr-jp",
+          "eu-kr-jp-kp"
+        ],
+        "message": "일부 국가 영입 선호 규칙을 함께 수정합니다. 게임 내 적용 순서는 미검증입니다."
+      }
+    ]
+  },
+  "items": {
+    "kr": {
+      "file": "XXX_한국7부확장.fmf",
+      "asset": "kr.fmf",
+      "version": "r1",
+      "article": "https://www.fmkorea.com/10697084672",
+      "size": 1292250,
+      "sha256": "47068ca878dcc2fc433c7e2b66f8480e4e6cc6253dfe45b6afba41c27a4f1c43",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-001/kr.fmf",
+      "target": "editor_data"
+    },
+    "kp": {
+      "file": "X_북한리그 v11.fmf",
+      "asset": "kp.fmf",
+      "version": "11",
+      "article": "https://www.fmkorea.com/10697096103",
+      "size": 301409,
+      "sha256": "cdd70a9046ac64c301e3659c3e704385e77aba6fc29cbaa08c467385da946fd2",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-001/kp.fmf",
+      "target": "editor_data"
+    },
+    "opsec-club": {
+      "file": "Y_OPSEC 국제단결컵 v1.fmf",
+      "asset": "opsec-club.fmf",
+      "version": "1",
+      "article": "https://www.fmkorea.com/10697096103",
+      "size": 1571,
+      "sha256": "4a229a9361fc5b7d51b1ffd8a81c884381d73014ae5c7bb18f456c81beb2bb1c",
+      "recommendedWith": [
+        "kp"
+      ],
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-001/opsec-club.fmf",
+      "target": "editor_data"
+    },
+    "opsec-nation": {
+      "file": "Y_OPSEC 국제친선컵 v1.fmf",
+      "asset": "opsec-nation.fmf",
+      "version": "1",
+      "article": "https://www.fmkorea.com/10697096103",
+      "size": 1691,
+      "sha256": "9f405b0da3876eea538f0f4b7b35b6b2b22c5437b4ff4294f1409aa91bb3e33d",
+      "recommendedWith": [
+        "kp"
+      ],
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-001/opsec-nation.fmf",
+      "target": "editor_data"
+    },
+    "eu-kp": {
+      "file": "Z_북한 유럽 이동 v5.fmf",
+      "asset": "eu-kp.fmf",
+      "version": "5",
+      "article": "https://www.fmkorea.com/10697096103",
+      "size": 39534,
+      "sha256": "6570b14e9d3caa9a9ccc3932e56bee39cf577a07e272b79d4c19217e996dfde6",
+      "countries": [
+        "kp"
+      ],
+      "exclusive": "europe",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-001/eu-kp.fmf",
+      "target": "editor_data"
+    },
+    "eu-jp": {
+      "file": "Z_일본 유럽 이동 v5.fmf",
+      "asset": "eu-jp.fmf",
+      "version": "5",
+      "article": "https://www.fmkorea.com/10697084672",
+      "size": 41345,
+      "sha256": "0db9ca95c6ef08264be913b843ef270cf68d7c1951eac4f82ff200b70424de57",
+      "countries": [
+        "jp"
+      ],
+      "exclusive": "europe",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-001/eu-jp.fmf",
+      "target": "editor_data"
+    },
+    "eu-jp-kp": {
+      "file": "Z_일본·북한 유럽 이동 v5.fmf",
+      "asset": "eu-jp-kp.fmf",
+      "version": "5",
+      "article": "https://www.fmkorea.com/10697096103",
+      "size": 42356,
+      "sha256": "763d050fa4590952b409902bd1cc4a07d9d4260cf0124dab7fc48c65e40ad65a",
+      "countries": [
+        "jp",
+        "kp"
+      ],
+      "exclusive": "europe",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-001/eu-jp-kp.fmf",
+      "target": "editor_data"
+    },
+    "eu-kr": {
+      "file": "Z_한국 유럽 이동 v5.fmf",
+      "asset": "eu-kr.fmf",
+      "version": "5",
+      "article": "https://www.fmkorea.com/10697084672",
+      "size": 53388,
+      "sha256": "63bbbe2f3484d640be6651fd64991ba11af2f86fa06e07cc92af198b780c98a7",
+      "countries": [
+        "kr"
+      ],
+      "exclusive": "europe",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-001/eu-kr.fmf",
+      "target": "editor_data"
+    },
+    "eu-kr-kp": {
+      "file": "Z_한국·북한 유럽 이동 v5.fmf",
+      "asset": "eu-kr-kp.fmf",
+      "version": "5",
+      "article": "https://www.fmkorea.com/10697096103",
+      "size": 54399,
+      "sha256": "6c445ff34e21bafa681cf8b11ac4418702d2bd7d351f5c4de83b000f8a1e92b4",
+      "countries": [
+        "kr",
+        "kp"
+      ],
+      "exclusive": "europe",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-001/eu-kr-kp.fmf",
+      "target": "editor_data"
+    },
+    "eu-kr-jp": {
+      "file": "Z_한국·일본 유럽 이동 v5.fmf",
+      "asset": "eu-kr-jp.fmf",
+      "version": "5",
+      "article": "https://www.fmkorea.com/10697084672",
+      "size": 55848,
+      "sha256": "7b4f55839d10a4f0bd7724df80159a879dae6bd08c31d2009c62e89fc3807440",
+      "countries": [
+        "kr",
+        "jp"
+      ],
+      "exclusive": "europe",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-001/eu-kr-jp.fmf",
+      "target": "editor_data"
+    },
+    "eu-kr-jp-kp": {
+      "file": "Z_한국·일본·북한 유럽 이동 v5.fmf",
+      "asset": "eu-kr-jp-kp.fmf",
+      "version": "5",
+      "article": "https://www.fmkorea.com/10697096103",
+      "size": 56920,
+      "sha256": "f15a1ee7b279bc36439499c2ce0f6cbed0fe5354a79a1817d92992ee93a2bf1a",
+      "countries": [
+        "kr",
+        "jp",
+        "kp"
+      ],
+      "exclusive": "europe",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-001/eu-kr-jp-kp.fmf",
+      "target": "editor_data"
+    },
+    "super": {
+      "file": "Y_동북아시아 슈퍼컵 v1.fmf",
+      "asset": "super.fmf",
+      "version": "1",
+      "article": "https://www.fmkorea.com/10696984925",
+      "size": 1718,
+      "sha256": "6cfd9a3afe7f912aa9e96c8dd48917b59b59b9646fd2607df5f26a525a59fcca",
+      "modes": [
+        "single"
+      ],
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-001/super.fmf",
+      "target": "editor_data",
+      "edition": "international-v1"
+    },
+    "challenge": {
+      "file": "Y_동북아시아 챌린지컵 v1.fmf",
+      "asset": "challenge.fmf",
+      "version": "1",
+      "article": "https://www.fmkorea.com/10696984925",
+      "size": 1829,
+      "sha256": "1aac13cb13003227421093a5b0a99ef44a4ad26210b2279ec0ac45d33031c2e1",
+      "modes": [
+        "single"
+      ],
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-001/challenge.fmf",
+      "target": "editor_data",
+      "edition": "international-v1"
+    },
+    "nations": {
+      "file": "Y_월드 네이션스컵 v1.fmf",
+      "asset": "nations.fmf",
+      "version": "1",
+      "article": "https://www.fmkorea.com/10696984925",
+      "size": 1585,
+      "sha256": "91db95944eee459a5ceaa703bf946766fce18cab5603c57fc04c214f29b25fdb",
+      "modes": [
+        "linked",
+        "single"
+      ],
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-001/nations.fmf",
+      "target": "editor_data",
+      "edition": "international-v1"
+    },
+    "rising": {
+      "file": "Y_월드 라이징컵 v1.fmf",
+      "asset": "rising.fmf",
+      "version": "1",
+      "article": "https://www.fmkorea.com/10696984925",
+      "size": 2347,
+      "sha256": "d20f60f82304b343f8881d0af4f239d99b2a7caa5f1d1f7a68f1064a203d15a7",
+      "modes": [
+        "single"
+      ],
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-001/rising.fmf",
+      "target": "editor_data",
+      "edition": "international-v1"
+    },
+    "open": {
+      "file": "Y_월드 오픈컵 v1.fmf",
+      "asset": "open.fmf",
+      "version": "1",
+      "article": "https://www.fmkorea.com/10696984925",
+      "size": 4083,
+      "sha256": "b0b4ddc6085d96f0846be0fc626f2b9ac05933ff60a1d17c76d699de6b84f688",
+      "modes": [
+        "single"
+      ],
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-001/open.fmf",
+      "target": "editor_data",
+      "edition": "international-v1"
+    },
+    "youth": {
+      "file": "Y_월드 유스 챔피언스컵 v1.fmf",
+      "asset": "youth.fmf",
+      "version": "1",
+      "article": "https://www.fmkorea.com/10696984925",
+      "size": 2282,
+      "sha256": "605c08b75a15b8db355f477842a99eba70f1620cf5e119d36d8f1c393c10fa48",
+      "modes": [
+        "linked",
+        "single"
+      ],
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-001/youth.fmf",
+      "target": "editor_data",
+      "edition": "international-v1"
+    },
+    "trophy": {
+      "file": "Y_월드 챔피언스 트로피 v1.fmf",
+      "asset": "trophy.fmf",
+      "version": "1",
+      "article": "https://www.fmkorea.com/10696984925",
+      "size": 2939,
+      "sha256": "8cbe472c2c0cf4e193ace99211b8c2af1269063ee4165c7b73669263289ad0aa",
+      "modes": [
+        "single"
+      ],
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-001/trophy.fmf",
+      "target": "editor_data",
+      "edition": "international-v1"
+    },
+    "east": {
+      "file": "Y_동북아시아 2대회 v1.fmf",
+      "asset": "east.fmf",
+      "version": "1",
+      "article": "https://www.fmkorea.com/10696984925",
+      "size": 2152,
+      "sha256": "9315c1099eb46ce192a450261600f116c6a541d7a12ed56218e8d2750f216ca7",
+      "modes": [
+        "linked"
+      ],
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-001/east.fmf",
+      "target": "editor_data",
+      "edition": "international-v1"
+    },
+    "world": {
+      "file": "Y_월드 클럽 3대회 v1.fmf",
+      "asset": "world.fmf",
+      "version": "1",
+      "article": "https://www.fmkorea.com/10696984925",
+      "size": 6396,
+      "sha256": "e9e3460f0fd4570324a754c355de7d8222f2cb5f88c8824f288f33e499de06ff",
+      "modes": [
+        "linked"
+      ],
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-001/world.fmf",
+      "target": "editor_data",
+      "edition": "international-v1"
+    },
+    "dprk-all-pangaea": {
+      "file": "DPRK_All_Pangaea_v11.ddt",
+      "asset": "dprk-all-pangaea.ddt",
+      "version": "11",
+      "article": "https://www.fmkorea.com/10697096103",
+      "size": 6543,
+      "sha256": "3794665b939e661699f688b7104912b6aa516ba77931f07239a14f77df371ff5",
+      "exclusive": "ddt",
+      "clubs": 245,
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-001/dprk-all-pangaea.ddt",
+      "target": "2700_fm"
+    },
+    "dprk-all": {
+      "file": "DPRK_All_v11.ddt",
+      "asset": "dprk-all.ddt",
+      "version": "11",
+      "article": "https://www.fmkorea.com/10697096103",
+      "size": 6998,
+      "sha256": "aa3ef521282d46e08336a84bbb47001769d2a4d56093337a381573d29783337b",
+      "exclusive": "ddt",
+      "clubs": 263,
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-001/dprk-all.ddt",
+      "target": "2700_fm"
+    },
+    "dprk-small-pangaea": {
+      "file": "DPRK_Small_Pangaea_v11.ddt",
+      "asset": "dprk-small-pangaea.ddt",
+      "version": "11",
+      "article": "https://www.fmkorea.com/10697096103",
+      "size": 3178,
+      "sha256": "5d9df5e272c8fcb9834a4fd2b3cf060400ee6ce2041fc155f97a4eead4f2a152",
+      "exclusive": "ddt",
+      "clubs": 119,
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-001/dprk-small-pangaea.ddt",
+      "target": "2700_fm"
+    },
+    "dprk-small": {
+      "file": "DPRK_Small_v11.ddt",
+      "asset": "dprk-small.ddt",
+      "version": "11",
+      "article": "https://www.fmkorea.com/10697096103",
+      "size": 3302,
+      "sha256": "783ed0e620bcfdb00b9ef635a65e973f64f88b89e31ff240867cda929604992e",
+      "exclusive": "ddt",
+      "clubs": 124,
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-001/dprk-small.ddt",
+      "target": "2700_fm"
+    },
+    "kr-jp-cups": {
+      "file": "한일 슈퍼.fmf",
+      "asset": "kr-jp-cups.fmf",
+      "version": "r1",
+      "article": "https://www.fmkorea.com/10693051229",
+      "size": 2130,
+      "sha256": "54f60347c4f062a140398589b76e2723e9bbf7294877bb850b1d735471657380",
+      "recommendedWith": [
+        "kr"
+      ],
+      "includes": [
+        "한일 슈퍼컵",
+        "한일 마이너컵"
+      ],
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-001/kr-jp-cups.fmf",
+      "target": "editor_data"
+    }
+  }
+}
