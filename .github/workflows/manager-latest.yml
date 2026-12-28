@@ -1,0 +1,51 @@
+name: Latest installer
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: manager-latest
+jobs:
+  sync:
+    if: github.event_name == 'workflow_dispatch' || (startsWith(github.event.release.tag_name, 'manager-v') && !github.event.release.prerelease)
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import os,re,json,hashlib,urllib.request as u
+          base='https://api.github.com/repos/furtwangler1952/FM27-Roster/releases'
+          def api(url,data=None,verb=None):
+           assert url.startswith((base,'https://uploads.github.com/repos/furtwangler1952/FM27-Roster/'))
+           binary=isinstance(data,bytes)
+           h={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Content-Type':'application/octet-stream' if binary else 'application/json'}
+           with u.urlopen(u.Request(url,data if data is None or binary else json.dumps(data).encode(),h,method=verb),timeout=240) as r:
+            return json.loads(r.read() or b'null')
+          rows=api(base+'?per_page=100')
+          r=max((x for x in rows if not x['draft'] and not x['prerelease'] and re.fullmatch(r'manager-v\d+\.\d+',x['tag_name'])),key=lambda x:tuple(map(int,x['tag_name'][9:].split('.'))))
+          tag=r['tag_name']
+          print(tag,flush=True)
+          alias='manager-latest'
+          a=next((x for x in rows if x['tag_name']==alias),None)
+          if not a:a=api(base,dict(tag_name=alias,draft=True,make_latest='false'))
+          for ext in ['exe','zip']:
+           name='FM27_Roster_Manager.'+ext
+           f,=[x for x in r['assets'] if x['name']==name or x['name']=='FM27_Roster_Manager_'+tag[8:]+'.'+ext]
+           old=next((x for x in a['assets'] if x['name']==name),None)
+           if old and old['digest']==f['digest'] and f['digest']:continue
+           with u.urlopen(f['browser_download_url'],timeout=180) as stream:b=stream.read()
+           assert 'sha256:'+hashlib.sha256(b).hexdigest()==f['digest']
+           new=api(a['upload_url'].split('{')[0]+'?name='+name+'.'+os.urandom(6).hex(),b)
+           assert new['digest']==f['digest']
+           if old:api(old['url'],dict(name=name+'.old'+str(old['id'])),'PATCH')
+           try:api(new['url'],dict(name=name),'PATCH')
+           except:
+            if old:api(old['url'],dict(name=name),'PATCH')
+            raise
+           if old:api(old['url'],verb='DELETE')
+           print(name,flush=True)
+          api(a['url'],dict(name='FM27 뉴비 딸깍 로스터 | 최신 설치기 '+tag[8:],body='[변경사항 및 버전별 다운로드]('+r['html_url']+')\n\nWindows용입니다. EXE 또는 ZIP 중 하나만 받으세요.',draft=False,prerelease=False,make_latest='false'),'PATCH')
+          assert api(base+'/latest')['tag_name'].startswith('rosters-')
+          PY
