@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "game": "FM27",
-  "release": "rosters-002",
+  "release": "rosters-003",
   "rules": {
     "europe": "zero-or-one",
     "ddt": "zero-or-one",
@@ -35,7 +35,11 @@
         ],
         "message": "한일 대회와 동북아 대회 동시 사용 시 일정이 늘어날 수 있습니다."
       }
-    ]
+    ],
+    "requireEurope": {
+      "kr": true,
+      "kp": false
+    }
   },
   "items": {
     "kr": {
@@ -45,13 +49,14 @@
       "article": "https://www.fmkorea.com/10697084672",
       "size": 1292250,
       "sha256": "47068ca878dcc2fc433c7e2b66f8480e4e6cc6253dfe45b6afba41c27a4f1c43",
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-002/kr.fmf",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/kr.fmf",
       "target": "editor_data",
       "title": "대한민국 7부 리그 확장",
       "category": "리그 확장",
       "summary": "한국 7부까지 리그 확장",
       "caution": "",
-      "changes": ""
+      "changes": "",
+      "order": 10
     },
     "kp": {
       "file": "X_북한리그 v11.fmf",
@@ -60,13 +65,14 @@
       "article": "https://www.fmkorea.com/10697096103",
       "size": 301409,
       "sha256": "cdd70a9046ac64c301e3659c3e704385e77aba6fc29cbaa08c467385da946fd2",
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-002/kp.fmf",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/kp.fmf",
       "target": "editor_data",
       "title": "북한 리그 확장",
       "category": "리그 확장",
       "summary": "162개 구단과 4부 리그, 유소년 육성과 해외 교류",
       "caution": "",
-      "changes": ""
+      "changes": "",
+      "order": 11
     },
     "opsec-club": {
       "file": "Y_OPSEC 국제단결컵 v1.fmf",
@@ -78,13 +84,15 @@
       "recommendedWith": [
         "kp"
       ],
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-002/opsec-club.fmf",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/opsec-club.fmf",
       "target": "editor_data",
       "title": "OPSEC 국제단결컵",
       "category": "국제대회",
       "summary": "격년제 클럽 대항전",
       "caution": "",
-      "changes": ""
+      "changes": "",
+      "order": 12,
+      "default": true
     },
     "opsec-nation": {
       "file": "Y_OPSEC 국제친선컵 v1.fmf",
@@ -96,13 +104,15 @@
       "recommendedWith": [
         "kp"
       ],
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-002/opsec-nation.fmf",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/opsec-nation.fmf",
       "target": "editor_data",
       "title": "OPSEC 국제친선컵",
       "category": "국제대회",
       "summary": "격년제 국가대표 대항전",
       "caution": "",
-      "changes": ""
+      "changes": "",
+      "order": 13,
+      "default": true
     },
     "eu-kp": {
       "file": "Z_북한 유럽 이동 v5.fmf",
@@ -115,13 +125,14 @@
         "kp"
       ],
       "exclusive": "europe",
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-002/eu-kp.fmf",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/eu-kp.fmf",
       "target": "editor_data",
       "title": "북한 유럽 이동",
       "category": "유럽 이동",
       "summary": "",
       "caution": "유럽 이동은 한 조합만 선택하세요.",
-      "changes": ""
+      "changes": "",
+      "order": 14
     },
     "eu-jp": {
       "file": "Z_일본 유럽 이동 v5.fmf",
@@ -134,13 +145,14 @@
         "jp"
       ],
       "exclusive": "europe",
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-002/eu-jp.fmf",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/eu-jp.fmf",
       "target": "editor_data",
       "title": "일본 유럽 이동",
       "category": "유럽 이동",
       "summary": "",
       "caution": "유럽 이동은 한 조합만 선택하세요.",
-      "changes": ""
+      "changes": "",
+      "order": 15
     },
     "eu-jp-kp": {
       "file": "Z_일본·북한 유럽 이동 v5.fmf",
@@ -154,13 +166,14 @@
         "kp"
       ],
       "exclusive": "europe",
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-002/eu-jp-kp.fmf",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/eu-jp-kp.fmf",
       "target": "editor_data",
       "title": "일본·북한 유럽 이동",
       "category": "유럽 이동",
       "summary": "",
       "caution": "유럽 이동은 한 조합만 선택하세요.",
-      "changes": ""
+      "changes": "",
+      "order": 16
     },
     "eu-kr": {
       "file": "Z_한국 유럽 이동 v5.fmf",
@@ -173,13 +186,14 @@
         "kr"
       ],
       "exclusive": "europe",
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-002/eu-kr.fmf",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/eu-kr.fmf",
       "target": "editor_data",
       "title": "한국 유럽 이동",
       "category": "유럽 이동",
       "summary": "",
       "caution": "유럽 이동은 한 조합만 선택하세요.",
-      "changes": ""
+      "changes": "",
+      "order": 17
     },
     "eu-kr-kp": {
       "file": "Z_한국·북한 유럽 이동 v5.fmf",
@@ -193,13 +207,14 @@
         "kp"
       ],
       "exclusive": "europe",
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-002/eu-kr-kp.fmf",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/eu-kr-kp.fmf",
       "target": "editor_data",
       "title": "한국·북한 유럽 이동",
       "category": "유럽 이동",
       "summary": "",
       "caution": "유럽 이동은 한 조합만 선택하세요.",
-      "changes": ""
+      "changes": "",
+      "order": 18
     },
     "eu-kr-jp": {
       "file": "Z_한국·일본 유럽 이동 v5.fmf",
@@ -213,13 +228,14 @@
         "jp"
       ],
       "exclusive": "europe",
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-002/eu-kr-jp.fmf",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/eu-kr-jp.fmf",
       "target": "editor_data",
       "title": "한국·일본 유럽 이동",
       "category": "유럽 이동",
       "summary": "",
       "caution": "유럽 이동은 한 조합만 선택하세요.",
-      "changes": ""
+      "changes": "",
+      "order": 19
     },
     "eu-kr-jp-kp": {
       "file": "Z_한국·일본·북한 유럽 이동 v5.fmf",
@@ -234,13 +250,14 @@
         "kp"
       ],
       "exclusive": "europe",
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-002/eu-kr-jp-kp.fmf",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/eu-kr-jp-kp.fmf",
       "target": "editor_data",
       "title": "한국·일본·북한 유럽 이동",
       "category": "유럽 이동",
       "summary": "",
       "caution": "유럽 이동은 한 조합만 선택하세요.",
-      "changes": ""
+      "changes": "",
+      "order": 20
     },
     "super": {
       "file": "Y_동북아시아 슈퍼컵 v1.fmf",
@@ -252,14 +269,16 @@
       "modes": [
         "single"
       ],
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-002/super.fmf",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/super.fmf",
       "target": "editor_data",
       "edition": "international-v1",
       "title": "동북아시아 슈퍼컵",
       "category": "국제대회",
-      "summary": "",
+      "summary": "동북아국가 상위리그 클럽대항전",
       "caution": "",
-      "changes": ""
+      "changes": "",
+      "order": 21,
+      "detail": "한국, 북한, 일본, 중국의 1부리그 구단들이 참가하는 대회입니다. 중하위권 구단도 국제경기를 경험할 수 있습니다."
     },
     "challenge": {
       "file": "Y_동북아시아 챌린지컵 v1.fmf",
@@ -271,14 +290,16 @@
       "modes": [
         "single"
       ],
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-002/challenge.fmf",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/challenge.fmf",
       "target": "editor_data",
       "edition": "international-v1",
       "title": "동북아시아 챌린지컵",
       "category": "국제대회",
-      "summary": "",
+      "summary": "동북아국가 하부리그 클럽대항전",
       "caution": "",
-      "changes": ""
+      "changes": "",
+      "order": 22,
+      "detail": "한·북·일·중 하부리그 구단들의 국제대회입니다. 한국은 K리그2부터 K4리그까지 참가합니다.\n(하부리그를 활성화하지 않아도 됩니다.)"
     },
     "nations": {
       "file": "Y_월드 네이션스컵 v1.fmf",
@@ -291,14 +312,16 @@
         "linked",
         "single"
       ],
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-002/nations.fmf",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/nations.fmf",
       "target": "editor_data",
       "edition": "international-v1",
       "title": "월드 네이션스컵",
       "category": "국제대회",
-      "summary": "",
+      "summary": "세계 국가대항전",
       "caution": "",
-      "changes": ""
+      "changes": "",
+      "order": 23,
+      "detail": "지역 예선 없이 전 세계 국가대표팀이 참가하는 단판 토너먼트입니다.\n월드컵 본선 진출이 어려운 국가들도 참가할 수 있도록 했으며 월드컵과 다른 연도에 개최됩니다"
     },
     "rising": {
       "file": "Y_월드 라이징컵 v1.fmf",
@@ -310,14 +333,16 @@
       "modes": [
         "single"
       ],
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-002/rising.fmf",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/rising.fmf",
       "target": "editor_data",
       "edition": "international-v1",
       "title": "월드 라이징컵",
       "category": "국제대회",
-      "summary": "",
+      "summary": "세계 하부리그 클럽대항전",
       "caution": "",
-      "changes": ""
+      "changes": "",
+      "order": 24,
+      "detail": "전 세계 51개국 69개 하부리그에서 256개 구단이 참가합니다.\n하부리그에서도 다양한 대륙의 구단들과 경쟁할 수 있습니다."
     },
     "open": {
       "file": "Y_월드 오픈컵 v1.fmf",
@@ -329,14 +354,16 @@
       "modes": [
         "single"
       ],
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-002/open.fmf",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/open.fmf",
       "target": "editor_data",
       "edition": "international-v1",
       "title": "월드 오픈컵",
       "category": "국제대회",
-      "summary": "",
+      "summary": "세계 클럽대항전",
       "caution": "",
-      "changes": ""
+      "changes": "",
+      "order": 25,
+      "detail": "전 세계 213개국 512개 구단이 참가하는 국제 대회입니다.\n국가별 리그 수준에 따라 출전권을 차등 배분했으며, 한 국가에 최대 6장까지 부여했습니다."
     },
     "youth": {
       "file": "Y_월드 유스 챔피언스컵 v1.fmf",
@@ -349,14 +376,16 @@
         "linked",
         "single"
       ],
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-002/youth.fmf",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/youth.fmf",
       "target": "editor_data",
       "edition": "international-v1",
       "title": "월드 유스 챔피언스컵",
       "category": "국제대회",
-      "summary": "",
+      "summary": "세계 U-20 국제대회",
       "caution": "",
-      "changes": ""
+      "changes": "",
+      "order": 26,
+      "detail": "64개국 128개 구단이 참가하는 유소년 국제대회입니다. 20세 이하 선수만 출전할 수 있습니다."
     },
     "trophy": {
       "file": "Y_월드 챔피언스 트로피 v1.fmf",
@@ -368,14 +397,16 @@
       "modes": [
         "single"
       ],
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-002/trophy.fmf",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/trophy.fmf",
       "target": "editor_data",
       "edition": "international-v1",
       "title": "월드 챔피언스 트로피",
       "category": "국제대회",
       "summary": "",
       "caution": "",
-      "changes": ""
+      "changes": "",
+      "order": 27,
+      "detail": "기존 클럽월드컵과 달리 각국 국내리그 우승팀을 우선 선발합니다. \n4팀씩 16개 조로 편성해 조별리그를 진행하고 상위 2팀이 32강에 진출합니다.\n기존 클럽월드컵과 다른 연도에 개최됩니다."
     },
     "east": {
       "file": "Y_동북아시아 2대회 v1.fmf",
@@ -387,14 +418,16 @@
       "modes": [
         "linked"
       ],
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-002/east.fmf",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/east.fmf",
       "target": "editor_data",
       "edition": "international-v1",
       "title": "동북아시아 2대회",
       "category": "국제대회",
       "summary": "챌린지컵 → 슈퍼컵",
       "caution": "",
-      "changes": ""
+      "changes": "",
+      "order": 28,
+      "detail": "1. 동북아시아 슈퍼컵\n한국, 북한, 일본, 중국의 1부리그 구단들이 참가하는 대회입니다. 중하위권 구단도 국제경기를 경험할 수 있습니다.\n\n2. 동북아시아 챌린지컵\n한·북·일·중 하부리그 구단들의 국제대회입니다. 한국은 K리그2부터 K4리그까지 참가합니다.(하부리그를 활성화하지 않아도 됩니다.)"
     },
     "world": {
       "file": "Y_월드 클럽 3대회 v1.fmf",
@@ -406,14 +439,16 @@
       "modes": [
         "linked"
       ],
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-002/world.fmf",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/world.fmf",
       "target": "editor_data",
       "edition": "international-v1",
       "title": "월드 클럽 3대회",
       "category": "국제대회",
       "summary": "라이징컵 → 오픈컵 → 챔피언스 트로피",
       "caution": "",
-      "changes": ""
+      "changes": "",
+      "order": 29,
+      "detail": "1. 월드 오픈컵\n전 세계 213개국 512개 구단이 참가하는 국제 FA컵입니다.\n국가별 리그 수준에 따라 출전권을 차등 배분했으며, 한 국가에 최대 6장까지 부여했습니다.\n\n2. 월드 라이징컵\n전 세계 51개국 69개 하부리그에서 256개 구단이 참가합니다.\n하부리그에서도 다양한 대륙의 구단들과 경쟁할 수 있습니다.\n\n3. 월드 챔피언스 트로피\n기존 클럽월드컵과 달리 각국 국내리그 우승팀을 우선 선발합니다. \n4팀씩 16개 조로 편성해 조별리그를 진행하고 상위 2팀이 32강에 진출합니다.\n기존 클럽월드컵과 다른 연도에 개최됩니다."
     },
     "dprk-all-pangaea": {
       "file": "DPRK_All_Pangaea_v11.ddt",
@@ -424,13 +459,14 @@
       "sha256": "3794665b939e661699f688b7104912b6aa516ba77931f07239a14f77df371ff5",
       "exclusive": "ddt",
       "clubs": 245,
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-002/dprk-all-pangaea.ddt",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/dprk-all-pangaea.ddt",
       "target": "2700_fm",
       "title": "제휴처 전체 · 판게아 추가판",
       "category": "제휴처 DDT",
       "summary": "245개 제휴처 선수 보존",
       "caution": "기존 판게아 2026.11.11 기준 추가용입니다.",
-      "changes": ""
+      "changes": "",
+      "order": 30
     },
     "dprk-all": {
       "file": "DPRK_All_v11.ddt",
@@ -441,13 +477,15 @@
       "sha256": "aa3ef521282d46e08336a84bbb47001769d2a4d56093337a381573d29783337b",
       "exclusive": "ddt",
       "clubs": 263,
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-002/dprk-all.ddt",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/dprk-all.ddt",
       "target": "2700_fm",
       "title": "제휴처 전체",
       "category": "제휴처 DDT",
       "summary": "263개 제휴처 선수 보존",
       "caution": "",
-      "changes": ""
+      "changes": "",
+      "order": 31,
+      "default": true
     },
     "dprk-small-pangaea": {
       "file": "DPRK_Small_Pangaea_v11.ddt",
@@ -458,13 +496,14 @@
       "sha256": "5d9df5e272c8fcb9834a4fd2b3cf060400ee6ce2041fc155f97a4eead4f2a152",
       "exclusive": "ddt",
       "clubs": 119,
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-002/dprk-small-pangaea.ddt",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/dprk-small-pangaea.ddt",
       "target": "2700_fm",
-      "title": "제휴처 전체 · 판게아 추가판",
+      "title": "제휴처 소규모 · 판게아 추가판",
       "category": "제휴처 DDT",
       "summary": "119개 제휴처 선수 보존",
       "caution": "기존 판게아 2026.11.11 기준 추가용입니다.",
-      "changes": ""
+      "changes": "",
+      "order": 32
     },
     "dprk-small": {
       "file": "DPRK_Small_v11.ddt",
@@ -475,21 +514,22 @@
       "sha256": "783ed0e620bcfdb00b9ef635a65e973f64f88b89e31ff240867cda929604992e",
       "exclusive": "ddt",
       "clubs": 124,
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-002/dprk-small.ddt",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/dprk-small.ddt",
       "target": "2700_fm",
-      "title": "제휴처 전체",
+      "title": "제휴처 소규모",
       "category": "제휴처 DDT",
       "summary": "124개 제휴처 선수 보존",
       "caution": "",
-      "changes": ""
+      "changes": "",
+      "order": 33
     },
     "kr-jp-cups": {
-      "file": "한일 슈퍼.fmf",
+      "file": "한일컵 확장판(KOR_JPN_Rival_Cups_Expanded).fmf",
       "asset": "kr-jp-cups.fmf",
-      "version": "r1",
+      "version": "1",
       "article": "https://www.fmkorea.com/10693051229",
-      "size": 2130,
-      "sha256": "54f60347c4f062a140398589b76e2723e9bbf7294877bb850b1d735471657380",
+      "size": 2090,
+      "sha256": "941859adcf608e15174f06b19f69253fb499ec230874daa92ed9250583f765b3",
       "recommendedWith": [
         "kr"
       ],
@@ -497,20 +537,59 @@
         "한일 슈퍼컵",
         "한일 마이너컵"
       ],
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-002/kr-jp-cups.fmf",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/kr-jp-cups.fmf",
       "target": "editor_data",
-      "title": "한일 슈퍼컵 · 마이너컵",
+      "title": "한일 슈퍼컵 · 마이너컵 (FULL)",
       "category": "국제대회",
-      "summary": "두 대회가 한 파일에 들어 있습니다.",
+      "summary": "총 16팀/32팀이 참여하는 기본 버전",
       "caution": "",
-      "changes": ""
+      "changes": "",
+      "order": 34,
+      "detail": "슈퍼컵 16팀, 마이너컵 32팀이 참여합니다.",
+      "conflicts": [
+        "mod-d90484a80f2012"
+      ]
+    },
+    "mod-d90484a80f2012": {
+      "title": "한일 슈퍼컵 · 마이너컵 단판",
+      "version": "1",
+      "category": "추가 콘텐츠",
+      "article": "",
+      "changes": "",
+      "caution": "",
+      "summary": "단판으로 일정 부담을 줄인 버전",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/mod-d90484a80f2012.fmf",
+      "target": "editor_data",
+      "order": 35,
+      "asset": "mod-d90484a80f2012.fmf",
+      "sha256": "d90484a80f2012b3b279c18177c7fd45ddf8171b6bf627bbeea1e5eab709f138",
+      "size": 1747,
+      "file": "한일컵 단판(KOR_JPN_Rival_Cups).fmf",
+      "detail": "각각 4팀이 참여하고 단판으로 경기가 치러집니다.",
+      "conflicts": [
+        "kr-jp-cups"
+      ]
     }
   },
   "ui": {
     "heading": "FM27 로스터",
     "intro": "원하는 리그와 대회를 선택하세요. 유럽 이동은 선택한 국가 조합에 맞춰 한 파일만 설치합니다.",
     "notice": "새 게임에서 설치한 FMF를 선택하세요. 기존 세이브에는 반영되지 않습니다.",
-    "finish": "FM27을 실행하고 새 게임의 에디터 데이터 목록을 확인하세요."
+    "finish": "FM27을 실행하고 새 게임의 에디터 데이터 목록을 확인하세요.",
+    "headline": "새 시즌을 여는\n가장 쉬운 방법.",
+    "description": "원하는 리그와 대회를 고르세요.\n필요한 파일과 설치 위치는 알아서 찾을게요."
   },
-  "notes": "북한 v11과 유럽 이동 v5 영입 선호 정밀 대조 완료. 중복 대상이 없어 기존 경고를 정정했습니다. 설치기 안내 문구와 개별 설명을 추가했습니다. FMF와 DDT는 이전과 동일합니다."
+  "notes": "한일 슈퍼컵/마이너컵 대회 단판과 기본판 구분하여 업로드",
+  "cards": {
+    "worlds": {
+      "title": "세계 국제대회",
+      "summary": "213개국 · 7개 대회",
+      "order": 12
+    },
+    "europe": {
+      "title": "유럽 이동",
+      "summary": "한국 · 일본 · 북한 중 선택",
+      "order": 13
+    }
+  }
 }
