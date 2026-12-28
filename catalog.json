@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "game": "FM27",
-  "release": "rosters-003",
+  "release": "rosters-004",
   "rules": {
     "europe": "zero-or-one",
     "ddt": "zero-or-one",
@@ -49,7 +49,7 @@
       "article": "https://www.fmkorea.com/10697084672",
       "size": 1292250,
       "sha256": "47068ca878dcc2fc433c7e2b66f8480e4e6cc6253dfe45b6afba41c27a4f1c43",
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/kr.fmf",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-004/kr.fmf",
       "target": "editor_data",
       "title": "대한민국 7부 리그 확장",
       "category": "리그 확장",
@@ -65,14 +65,25 @@
       "article": "https://www.fmkorea.com/10697096103",
       "size": 301409,
       "sha256": "cdd70a9046ac64c301e3659c3e704385e77aba6fc29cbaa08c467385da946fd2",
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/kp.fmf",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-004/kp.fmf",
       "target": "editor_data",
       "title": "북한 리그 확장",
       "category": "리그 확장",
       "summary": "162개 구단과 4부 리그, 유소년 육성과 해외 교류",
       "caution": "",
       "changes": "",
-      "order": 11
+      "order": 11,
+      "variantLabel": "본판",
+      "groupTitle": "북한 리그 확장",
+      "variantHint": "새 게임 설정에서 생성선수 추가를 켜세요.",
+      "conflicts": [
+        "kp-u20",
+        "kp-xi"
+      ],
+      "variantLocks": [
+        "kp-u20",
+        "kp-xi"
+      ]
     },
     "opsec-club": {
       "file": "Y_OPSEC 국제단결컵 v1.fmf",
@@ -84,7 +95,7 @@
       "recommendedWith": [
         "kp"
       ],
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/opsec-club.fmf",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-004/opsec-club.fmf",
       "target": "editor_data",
       "title": "OPSEC 국제단결컵",
       "category": "국제대회",
@@ -104,7 +115,7 @@
       "recommendedWith": [
         "kp"
       ],
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/opsec-nation.fmf",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-004/opsec-nation.fmf",
       "target": "editor_data",
       "title": "OPSEC 국제친선컵",
       "category": "국제대회",
@@ -125,7 +136,7 @@
         "kp"
       ],
       "exclusive": "europe",
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/eu-kp.fmf",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-004/eu-kp.fmf",
       "target": "editor_data",
       "title": "북한 유럽 이동",
       "category": "유럽 이동",
@@ -145,7 +156,7 @@
         "jp"
       ],
       "exclusive": "europe",
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/eu-jp.fmf",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-004/eu-jp.fmf",
       "target": "editor_data",
       "title": "일본 유럽 이동",
       "category": "유럽 이동",
@@ -166,7 +177,7 @@
         "kp"
       ],
       "exclusive": "europe",
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/eu-jp-kp.fmf",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-004/eu-jp-kp.fmf",
       "target": "editor_data",
       "title": "일본·북한 유럽 이동",
       "category": "유럽 이동",
@@ -186,7 +197,7 @@
         "kr"
       ],
       "exclusive": "europe",
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/eu-kr.fmf",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-004/eu-kr.fmf",
       "target": "editor_data",
       "title": "한국 유럽 이동",
       "category": "유럽 이동",
@@ -207,7 +218,7 @@
         "kp"
       ],
       "exclusive": "europe",
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/eu-kr-kp.fmf",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-004/eu-kr-kp.fmf",
       "target": "editor_data",
       "title": "한국·북한 유럽 이동",
       "category": "유럽 이동",
@@ -228,7 +239,7 @@
         "jp"
       ],
       "exclusive": "europe",
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/eu-kr-jp.fmf",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-004/eu-kr-jp.fmf",
       "target": "editor_data",
       "title": "한국·일본 유럽 이동",
       "category": "유럽 이동",
@@ -250,7 +261,7 @@
         "kp"
       ],
       "exclusive": "europe",
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/eu-kr-jp-kp.fmf",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-004/eu-kr-jp-kp.fmf",
       "target": "editor_data",
       "title": "한국·일본·북한 유럽 이동",
       "category": "유럽 이동",
@@ -269,7 +280,7 @@
       "modes": [
         "single"
       ],
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/super.fmf",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-004/super.fmf",
       "target": "editor_data",
       "edition": "international-v1",
       "title": "동북아시아 슈퍼컵",
@@ -290,7 +301,7 @@
       "modes": [
         "single"
       ],
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/challenge.fmf",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-004/challenge.fmf",
       "target": "editor_data",
       "edition": "international-v1",
       "title": "동북아시아 챌린지컵",
@@ -312,7 +323,7 @@
         "linked",
         "single"
       ],
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/nations.fmf",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-004/nations.fmf",
       "target": "editor_data",
       "edition": "international-v1",
       "title": "월드 네이션스컵",
@@ -333,7 +344,7 @@
       "modes": [
         "single"
       ],
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/rising.fmf",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-004/rising.fmf",
       "target": "editor_data",
       "edition": "international-v1",
       "title": "월드 라이징컵",
@@ -354,7 +365,7 @@
       "modes": [
         "single"
       ],
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/open.fmf",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-004/open.fmf",
       "target": "editor_data",
       "edition": "international-v1",
       "title": "월드 오픈컵",
@@ -376,7 +387,7 @@
         "linked",
         "single"
       ],
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/youth.fmf",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-004/youth.fmf",
       "target": "editor_data",
       "edition": "international-v1",
       "title": "월드 유스 챔피언스컵",
@@ -397,7 +408,7 @@
       "modes": [
         "single"
       ],
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/trophy.fmf",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-004/trophy.fmf",
       "target": "editor_data",
       "edition": "international-v1",
       "title": "월드 챔피언스 트로피",
@@ -418,7 +429,7 @@
       "modes": [
         "linked"
       ],
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/east.fmf",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-004/east.fmf",
       "target": "editor_data",
       "edition": "international-v1",
       "title": "동북아시아 2대회",
@@ -439,7 +450,7 @@
       "modes": [
         "linked"
       ],
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/world.fmf",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-004/world.fmf",
       "target": "editor_data",
       "edition": "international-v1",
       "title": "월드 클럽 3대회",
@@ -459,7 +470,7 @@
       "sha256": "3794665b939e661699f688b7104912b6aa516ba77931f07239a14f77df371ff5",
       "exclusive": "ddt",
       "clubs": 245,
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/dprk-all-pangaea.ddt",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-004/dprk-all-pangaea.ddt",
       "target": "2700_fm",
       "title": "제휴처 전체 · 판게아 추가판",
       "category": "제휴처 DDT",
@@ -477,7 +488,7 @@
       "sha256": "aa3ef521282d46e08336a84bbb47001769d2a4d56093337a381573d29783337b",
       "exclusive": "ddt",
       "clubs": 263,
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/dprk-all.ddt",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-004/dprk-all.ddt",
       "target": "2700_fm",
       "title": "제휴처 전체",
       "category": "제휴처 DDT",
@@ -496,7 +507,7 @@
       "sha256": "5d9df5e272c8fcb9834a4fd2b3cf060400ee6ce2041fc155f97a4eead4f2a152",
       "exclusive": "ddt",
       "clubs": 119,
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/dprk-small-pangaea.ddt",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-004/dprk-small-pangaea.ddt",
       "target": "2700_fm",
       "title": "제휴처 소규모 · 판게아 추가판",
       "category": "제휴처 DDT",
@@ -514,7 +525,7 @@
       "sha256": "783ed0e620bcfdb00b9ef635a65e973f64f88b89e31ff240867cda929604992e",
       "exclusive": "ddt",
       "clubs": 124,
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/dprk-small.ddt",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-004/dprk-small.ddt",
       "target": "2700_fm",
       "title": "제휴처 소규모",
       "category": "제휴처 DDT",
@@ -537,7 +548,7 @@
         "한일 슈퍼컵",
         "한일 마이너컵"
       ],
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/kr-jp-cups.fmf",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-004/kr-jp-cups.fmf",
       "target": "editor_data",
       "title": "한일 슈퍼컵 · 마이너컵 (FULL)",
       "category": "국제대회",
@@ -548,17 +559,23 @@
       "detail": "슈퍼컵 16팀, 마이너컵 32팀이 참여합니다.",
       "conflicts": [
         "mod-d90484a80f2012"
+      ],
+      "groupTitle": "한일 슈퍼컵 · 마이너컵",
+      "variantLabel": "기본판",
+      "variantHint": "기존 FULL 버전",
+      "variantLocks": [
+        "mod-d90484a80f2012"
       ]
     },
     "mod-d90484a80f2012": {
       "title": "한일 슈퍼컵 · 마이너컵 단판",
       "version": "1",
-      "category": "추가 콘텐츠",
+      "category": "국제대회",
       "article": "",
       "changes": "",
       "caution": "",
       "summary": "단판으로 일정 부담을 줄인 버전",
-      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-003/mod-d90484a80f2012.fmf",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-004/mod-d90484a80f2012.fmf",
       "target": "editor_data",
       "order": 35,
       "asset": "mod-d90484a80f2012.fmf",
@@ -568,6 +585,71 @@
       "detail": "각각 4팀이 참여하고 단판으로 경기가 치러집니다.",
       "conflicts": [
         "kr-jp-cups"
+      ],
+      "variantOf": "kr-jp-cups",
+      "variantLabel": "단판",
+      "variantHint": "경기 수를 줄인 단판 방식",
+      "default": false,
+      "variantLocks": [
+        "kr-jp-cups"
+      ]
+    },
+    "kp-xi": {
+      "file": "X_북한리그 v11 1군.fmf",
+      "asset": "kp-xi.fmf",
+      "version": "11",
+      "article": "https://www.fmkorea.com/10697096103",
+      "size": 576178,
+      "sha256": "48718a30f970ed9411b75c1b5a6e9af099e67b579e87065030fc842901701e5b",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-004/kp-xi.fmf",
+      "target": "editor_data",
+      "title": "북한 리그 확장 · 1군",
+      "category": "리그 확장",
+      "summary": "선수가 없던 148개 구단에 11명씩 추가 · 총 1,628명",
+      "caution": "",
+      "changes": "선수가 없던 148개 구단에 11명씩 추가 · 총 1,628명",
+      "order": 12,
+      "variantLabel": "1군 생성선수 추가판",
+      "variantHint": "선수가 없던 148개 구단에 11명씩 추가 · 총 1,628명",
+      "variantOf": "kp",
+      "detail": "선수가 없던 148개 구단에 11명씩 추가 · 총 1,628명\n다른 북한 리그 확장판과 함께 사용하지 마세요.",
+      "conflicts": [
+        "kp",
+        "kp-u20"
+      ],
+      "default": false,
+      "variantLocks": [
+        "kp",
+        "kp-u20"
+      ]
+    },
+    "kp-u20": {
+      "file": "X_북한리그 v11 1군+U20.fmf",
+      "asset": "kp-u20.fmf",
+      "version": "11",
+      "article": "https://www.fmkorea.com/10697096103",
+      "size": 858317,
+      "sha256": "f13f5b90d2b4b22cdb5da9cf1434681c9e60a2058389d87e6e1ef2fbded483dd",
+      "url": "https://github.com/furtwangler1952/FM27-Roster/releases/download/rosters-004/kp-u20.fmf",
+      "target": "editor_data",
+      "title": "북한 리그 확장 · 1군+U20",
+      "category": "리그 확장",
+      "summary": "148개 구단에 1군 11명과 U20 11명씩 추가 · 총 3,256명",
+      "caution": "",
+      "changes": "148개 구단에 1군 11명과 U20 11명씩 추가 · 총 3,256명",
+      "order": 13,
+      "variantLabel": "1군+U20 생성선수 추가판",
+      "variantHint": "148개 구단에 1군 11명과 U20 11명씩 추가 · 총 3,256명",
+      "variantOf": "kp",
+      "detail": "148개 구단에 1군 11명과 U20 11명씩 추가 · 총 3,256명\n다른 북한 리그 확장판과 함께 사용하지 마세요.",
+      "conflicts": [
+        "kp",
+        "kp-xi"
+      ],
+      "default": false,
+      "variantLocks": [
+        "kp",
+        "kp-xi"
       ]
     }
   },
@@ -579,7 +661,7 @@
     "headline": "새 시즌을 여는\n가장 쉬운 방법.",
     "description": "원하는 리그와 대회를 고르세요.\n필요한 파일과 설치 위치는 알아서 찾을게요."
   },
-  "notes": "한일 슈퍼컵/마이너컵 대회 단판과 기본판 구분하여 업로드",
+  "notes": "북한 리그 확장 본판·1군·1군+U20 선택 및 한일 슈퍼컵 기본판·단판 선택 지원. 사용자용 v2.3 이상을 사용하세요.",
   "cards": {
     "worlds": {
       "title": "세계 국제대회",
