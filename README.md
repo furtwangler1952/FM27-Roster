@@ -1,6 +1,6 @@
 # FM27 로스터 모음
 
-**[뉴비 딸깍 로스터 3.4 설치기](https://github.com/furtwangler1952/FM27-Roster/releases/download/manager-v3.4/FM27_Roster_Manager_v3.4.zip)** · [설치기 사용 안내](https://github.com/furtwangler1952/FM27-Roster/releases/tag/manager-v3.4)
+**[뉴비 딸깍 로스터 4.4 설치기](https://github.com/furtwangler1952/FM27-Roster/releases/download/manager-v4.4/FM27_Roster_Manager_v4.4.zip)** · [설치기 사용 안내](https://github.com/furtwangler1952/FM27-Roster/releases/tag/manager-v4.4)
 
 게임을 종료한 뒤 설치기에서 원하는 항목을 고르고 새 게임에 적용하세요. 전체 로스터 ZIP에는 서로 배타적인 버전이 함께 들어 있습니다.
 
@@ -8,7 +8,7 @@
 
 | 콘텐츠 | 사용 방법 |
 |---|---|
-| [한국 7부 확장](https://www.fmkorea.com/10697084672) | XXX_한국7부확장.fmf 사용 |
+| [한국 7부 확장](https://www.fmkorea.com/10697084672) | XXX_한국7부확장.fmf r2 사용 · [한국 로고 설치와 원작자 안내](KOREA.md) |
 | [북한 1~4부 확장 v11](https://www.fmkorea.com/10697096103) | X_북한리그 v11.fmf 사용. 원작 trevanbaxter · proseuche |
 | 유럽 이동 v5 | 한국·일본·북한 중 이동할 국가가 모두 적힌 파일 **한 개만** 선택. 아시아에 남길 경우 생략 |
 | OPSEC | 북한 로스터용 별도 선택. 국제단결컵은 국가대표 16팀, 국제우호컵(구 국제친선컵)은 클럽 32팀입니다. 합본 또는 개별판을 선택하세요. |
