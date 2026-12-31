@@ -1,8 +1,12 @@
 # FM27 로스터 모음
 
-**[뉴비 딸깍 로스터 4.4 설치기](https://github.com/furtwangler1952/FM27-Roster/releases/download/manager-v4.4/FM27_Roster_Manager_v4.4.zip)** · [설치기 사용 안내](https://github.com/furtwangler1952/FM27-Roster/releases/tag/manager-v4.4)
+**[뉴비 딸깍 로스터 4.5 설치기](https://github.com/furtwangler1952/FM27-Roster/releases/download/manager-v4.5/FM27_Roster_Manager_v4.5.zip)** · [설치기 사용 안내](https://github.com/furtwangler1952/FM27-Roster/releases/tag/manager-v4.5)
 
 게임을 종료한 뒤 설치기에서 원하는 항목을 고르고 새 게임에 적용하세요. 전체 로스터 ZIP에는 서로 배타적인 버전이 함께 들어 있습니다.
+
+## 한국 로고 보조 매칭 (v4.5)
+
+기존 4.4 사용자도 한국 로고 메뉴에서 세이브 파일을 다시 선택하고 자동 설치하세요. 원본 로스터 및 로고팩은 [mediocre](https://www.fmkorea.com/10687591649) 제작입니다. [김천시민 이름 보정 파일과 설치 안내](https://github.com/furtwangler1952/FM27-Roster/releases/tag/manager-v4.5)
 
 ## 로스터 선택
 
